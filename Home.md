@@ -1,3 +1,3 @@
 # PetitCat wiki
 
-[Home of the wiki](blob/master/docs/wiki/home.md)
+[Home of the wiki](https://github.com/UCLy/INIT2/blob/master/docs/wiki/home.md)
